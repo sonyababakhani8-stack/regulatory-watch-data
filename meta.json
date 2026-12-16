@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-16T15:29:12+00:00",
+ "company": "",
+ "label": "Draft - for expert review",
+ "disclaimer": "DRAFT FOR EXPERT REVIEW. Collected automatically from official sources and filtered with fixed keywords. This is not a legal or regulatory assessment and nothing in it has been approved. A qualified person must check every finding against the original before it is used, for example in a post-market surveillance report. A source listed as failed or not connected was not checked: for that source this report says nothing.",
+ "independent_note": "Independent product proposal - not an official system of the company.",
+ "what_baseline_means": "Baseline: stored at the first check of its source, as the starting point. A baseline finding was already published before the platform started watching; it is not news.",
+ "what_new_means": "New: first seen at the latest check of its source, and not part of that source's first check.",
+ "findings_total": 280,
+ "set_aside_as_not_relevant_and_left_out": 0,
+ "new": 0,
+ "baseline": 280,
+ "changed_at_source": 0,
+ "per_source": {
+  "FDA adverse event reports (MAUDE, via openFDA)": 174,
+  "FDA device recalls (via openFDA)": 8,
+  "FDA 510(k) clearances (via openFDA)": 5,
+  "FDA warning letters": 1,
+  "European Commission - medical devices, latest updates (MDR)": 28,
+  "EUDAMED (European database on medical devices)": 0,
+  "BfArM field safety notices (Kundeninformationen)": 28,
+  "Swissmedic recalls and field safety corrective actions": 18,
+  "MHRA medical safety alerts and field safety notices": 3,
+  "Health Canada recalls and safety alerts (medical devices)": 12,
+  "ANSM safety information (medical devices)": 0,
+  "TGA database of recalls, product alerts and product corrections (DRAC)": 3
+ },
+ "per_country": {
+  "USA": 188,
+  "EU": 28,
+  "Germany": 28,
+  "Switzerland": 18,
+  "Canada": 12,
+  "Australia": 3,
+  "United Kingdom": 3
+ },
+ "per_relevance": {
+  "Competitor: orthosis, brace, bandage or tape": 165,
+  "Similar product (orthosis, bandage or tape)": 38,
+  "Regulatory news (not product-specific)": 28,
+  "Competitor (other product)": 25,
+  "Ankle product": 24
+ },
+ "per_review_status": {
+  "Draft - not reviewed": 280
+ },
+ "per_finding_type": {
+  "Adverse event report": 174,
+  "EU regulatory news": 28,
+  "Field safety notice": 28,
+  "Recall": 23,
+  "Field safety corrective action": 18,
+  "510(k) clearance": 5,
+  "Field safety notice / safety alert": 3,
+  "Warning letter": 1
+ },
+ "sources_total": 12,
+ "sources_with_current_information": 11,
+ "sources_without_current_information": [
+  "EUDAMED (European database on medical devices)"
+ ],
+ "not_connected": [
+  "EUDAMED (European database on medical devices)"
+ ],
+ "warning": "No finding does NOT mean nothing happened: a source listed without current information was not checked.",
+ "e_mail_addresses_removed": 0,
+ "left_out_on_purpose": [
+  "who reviewed a finding and the review notes",
+  "who recorded a check by hand or imported a file",
+  "findings set aside as not relevant",
+  "settings, keys and folders on the computer"
+ ]
+}
