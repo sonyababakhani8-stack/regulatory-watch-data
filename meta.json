@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:14:00+00:00",
+ "generated_at": "2026-12-21T11:52:14+00:00",
  "company": "",
  "label": "Draft - for expert review",
  "disclaimer": "DRAFT FOR EXPERT REVIEW. Collected automatically from official sources and filtered with fixed keywords. This is not a legal or regulatory assessment and nothing in it has been approved. A qualified person must check every finding against the original before it is used, for example in a post-market surveillance report. A source listed as failed or not connected was not checked: for that source this report says nothing.",
@@ -55,13 +55,9 @@
   "Warning letter": 1
  },
  "sources_total": 12,
- "sources_with_current_information": 7,
+ "sources_with_current_information": 11,
  "sources_without_current_information": [
-  "EUDAMED (European database on medical devices)",
-  "Swissmedic recalls and field safety corrective actions",
-  "MHRA medical safety alerts and field safety notices",
-  "Health Canada recalls and safety alerts (medical devices)",
-  "ANSM safety information (medical devices)"
+  "EUDAMED (European database on medical devices)"
  ],
  "not_connected": [
   "EUDAMED (European database on medical devices)"
