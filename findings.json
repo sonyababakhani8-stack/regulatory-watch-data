@@ -581,7 +581,7 @@
   "matched_terms": [],
   "is_baseline": true,
   "is_new": false,
-  "changed_at_source": false,
+  "changed_at_source": true,
   "core": false
  },
  {
