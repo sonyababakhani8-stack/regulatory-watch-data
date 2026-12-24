@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T06:16:56+00:00",
+ "generated_at": "2026-12-24T12:14:13+00:00",
  "company": "",
  "label": "Draft - for expert review",
  "disclaimer": "DRAFT FOR EXPERT REVIEW. Collected automatically from official sources and filtered with fixed keywords. This is not a legal or regulatory assessment and nothing in it has been approved. A qualified person must check every finding against the original before it is used, for example in a post-market surveillance report. A source listed as failed or not connected was not checked: for that source this report says nothing.",
  "independent_note": "Independent product proposal - not an official system of the company.",
  "what_baseline_means": "Baseline: stored at the first check of its source, as the starting point. A baseline finding was already published before the platform started watching; it is not news.",
  "what_new_means": "New: first seen at the latest check of its source, and not part of that source's first check.",
- "findings_total": 280,
+ "findings_total": 281,
  "set_aside_as_not_relevant_and_left_out": 0,
- "new": 0,
+ "new": 1,
  "baseline": 280,
  "changed_at_source": 1,
  "per_source": {
@@ -16,7 +16,7 @@
   "FDA device recalls (via openFDA)": 8,
   "FDA 510(k) clearances (via openFDA)": 5,
   "FDA warning letters": 1,
-  "European Commission - medical devices, latest updates (MDR)": 28,
+  "European Commission - medical devices, latest updates (MDR)": 29,
   "EUDAMED (European database on medical devices)": 0,
   "BfArM field safety notices (Kundeninformationen)": 28,
   "Swissmedic recalls and field safety corrective actions": 18,
@@ -27,7 +27,7 @@
  },
  "per_country": {
   "USA": 188,
-  "EU": 28,
+  "EU": 29,
   "Germany": 28,
   "Switzerland": 18,
   "Canada": 12,
@@ -37,16 +37,16 @@
  "per_relevance": {
   "Competitor: orthosis, brace, bandage or tape": 165,
   "Similar product (orthosis, bandage or tape)": 38,
-  "Regulatory news (not product-specific)": 28,
+  "Regulatory news (not product-specific)": 29,
   "Competitor (other product)": 25,
   "Ankle product": 24
  },
  "per_review_status": {
-  "Draft - not reviewed": 280
+  "Draft - not reviewed": 281
  },
  "per_finding_type": {
   "Adverse event report": 174,
-  "EU regulatory news": 28,
+  "EU regulatory news": 29,
   "Field safety notice": 28,
   "Recall": 23,
   "Field safety corrective action": 18,
