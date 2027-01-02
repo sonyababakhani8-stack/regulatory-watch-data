@@ -25,6 +25,31 @@
   "core": false
  },
  {
+  "source_key": "ec_mdr_news",
+  "source_name": "European Commission - medical devices, latest updates (MDR)",
+  "country": "EU",
+  "finding_type": "EU regulatory news",
+  "external_id": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en#sec7 | New MDCG Position Paper 2026-8 on how to handle device registrations in Eudamed where functionalities are not yet available",
+  "title": "New MDCG Position Paper 2026-8 on how to handle device registrations in Eudamed where functionalities are not yet available",
+  "product": "",
+  "manufacturer": "",
+  "event_date": "2026-12-22",
+  "summary": "News published by the European Commission (medical devices sector): New MDCG Position Paper 2026-8 on how to handle device registrations in Eudamed where functionalities are not yet available. Open the link for the full text.",
+  "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en#sec7",
+  "relevance": "Regulatory news (not product-specific)",
+  "competitor": null,
+  "language": "en",
+  "first_seen_at": "2027-01-02T06:12:03+00:00",
+  "review_status": "Draft - not reviewed",
+  "event_kind": null,
+  "id": 334,
+  "matched_terms": [],
+  "is_baseline": false,
+  "is_new": true,
+  "changed_at_source": false,
+  "core": false
+ },
+ {
   "source_key": "bfarm_fsn",
   "source_name": "BfArM field safety notices (Kundeninformationen)",
   "country": "Germany",
@@ -114,7 +139,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Urgent Field Safety Notice for IROM / DONJOY / SHORT,BLK by DJO, LLC. Product group: Orthopaedic / Rehabilitation technology - orthoses. BfArM reference 54226/26. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/15/2026/54226-26_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -122,6 +147,7 @@
   "id": 226,
   "matched_terms": [
    "orthoses",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -149,6 +175,7 @@
   "event_kind": "Injury",
   "id": 2,
   "matched_terms": [
+   "afo",
    "ankle",
    "brace"
   ],
@@ -177,6 +204,7 @@
   "event_kind": "Injury",
   "id": 1,
   "matched_terms": [
+   "afo",
    "ankle",
    "brace"
   ],
@@ -222,21 +250,22 @@
   "event_date": "2026-11-12",
   "summary": "Malfunction report received by the FDA on 2026-11-12 (event date given in the report: 2026-10-02). Device: ProCare XCELTRAX (ORTHOSIS, CORRECTIVE SHOE), manufacturer DJO, LLC, FDA product code KNP. Device problem: Naturally Worn. Patient problem: Discomfort. Reported text: \"Patient has been wearing a tall walking boot, but the posterior padding near the heel was worn down and rubbing on the patient's heel. She added extra padding to the area, but that did not help her discomfort. A new boot was issued.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=51360172",
-  "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "relevance": "Ankle product",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Malfunction",
   "id": 10,
   "matched_terms": [
+   "xceltrax",
    "orthosis",
    "DJO"
   ],
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "ec_mdr_news",
@@ -286,7 +315,6 @@
    "limb brace",
    "orthosis",
    "DonJoy",
-   "Donjoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -411,7 +439,7 @@
   "summary": "Injury report received by the FDA on 2026-10-09 (event date given in the report: 2026-07-07). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Unintended System Motion. Patient problem: Insufficient Information. Reported text: \"The complaint alleges DonJoy X-Rom Post Op Knee Brace, which, when used on (b)(6) 2026, resulted in the brace giving out, resulting in injury.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=51058603",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -419,6 +447,7 @@
   "id": 11,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -721,7 +750,7 @@
   "summary": "TGA Action ID RC-2026-RN-00586-1. Recall / Wholesale level / hazard classification Class I, by Enovis Surgical Australia Pty Ltd. Product: Adaptable Beach Chair Positioning Kit Product code: 804-33-300 Lot: 2023032001. ARTG number 396179. Reason given: Quantum OPS Adaptable Beach Chair Positioning Kits may be affected by a fracture of a welded joint below the patient headrest. The affected welded joint provides structural support for the patient headrest. The potential consequences include loss of head support, unintended patient movement, disruption to airway management, interruption to the surgical procedure and/or disruption to surgical workflow. Fracture of the welded joint supporting the patient headrest may result in partial or complete loss of head support and/or unintended movement of the headrest during a surgical procedure. This m…. Action commenced 2026-08-12.",
   "url": "https://www.tga.gov.au/safety/recalls-and-other-market-actions/database-recalls-product-alerts-and-product-corrections-drac",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "Enovis (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-15T13:48:44+00:00",
   "review_status": "Draft - not reviewed",
@@ -774,14 +803,16 @@
   "event_date": "2026-08-04",
   "summary": "Injury report received by the FDA on 2026-08-04 (event date given in the report: 2026-07-08). Device: DONJOY (EXCYABIR Hip Brace, UNIV, ADV), manufacturer DJO LLC, FDA product code ITS. Device problem: Patient Device Interaction Problem. Patient problem: Abrasion, Unspecified Infection. Reported text: \"It was reported that the patient developed sores that became infected from sharp edges found in the lower leg portion of the brace.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=50136077",
-  "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Injury",
   "id": 12,
   "matched_terms": [
+   "hip brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -802,7 +833,7 @@
   "summary": "Malfunction report received by the FDA on 2026-08-03 (event date given in the report: 2026-07-17). Device: Donjoy XROM Post-Op Knee Brace (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO, LLC, FDA product code ITQ. Device problem: Positioning Failure. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"Patient reported brace hinge was not staying locked at its flexion maximum (50 degrees). Whenever patient would move his knee, the dial would pop out of the groove it should have been stationary in and no longer limited the patient which is necessary for safe and effective post-…\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=50116419",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -810,6 +841,7 @@
   "id": 13,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -854,7 +886,7 @@
   "event_date": "2026-07-21",
   "summary": "Injury report received by the FDA on 2026-07-21 (event date given in the report: 2024-09-09). Device: AIRCAST (ORTHOSIS, LIMB BRACE), manufacturer DJO, LLC., FDA product code IQI (Orthosis, Limb Brace). Device problem: Material Protrusion/Extrusion. Patient problem: Unspecified Infection, Deformity/ Disfigurement. Reported text: \"MY LEFT FOOT PLACED IN AN AIRCAST BOOT MADE BY DJO GLOBAL (NOW OWNED BY ENOVIS CORPORATION) BY MY DOCTOR ON (b)(6) 2024. A FASTENING DEVICES THAT APPEARS TO BE A RIVET, WITHOUT BEING NOTICED, PROTRUDED FROM THE COVER OF THE AIRCAST BOOT AND WENT INTO MY ANKLE CAUSING DELAY IN TR…\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=25893557",
-  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "relevance": "Other product, but its full text names the ankle",
   "competitor": "Aircast",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
@@ -870,7 +902,7 @@
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "ec_mdr_news",
@@ -944,7 +976,7 @@
   "matched_terms": [],
   "is_baseline": true,
   "is_new": false,
-  "changed_at_source": true,
+  "changed_at_source": false,
   "core": false
  },
  {
@@ -1034,14 +1066,16 @@
   "event_date": "2026-05-20",
   "summary": "Malfunction report received by the FDA on 2026-05-20 (event date given in the report: 2026-05-11). Device: DONJOY ECONOMY WRAP AROUND HINGE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO, LLC, FDA product code ITQ. Patient problem: Insufficient Information. Reported text: \"PATIENT WAS ISSUED WRAP AROUND HINGED KNEE BRACE [REDACTED]. SHE BROUGHT THE BRACE TO HER F/U [FOLLOW UP] APPOINTMENT [REDACTED]-35 DAYS LATER AND THE VELCRO WAS NO LONGER EFFECTIVE. A NEW KNEE BRACE WAS ISSUED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=25229068",
-  "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Malfunction",
   "id": 15,
   "matched_terms": [
+   "brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -1075,6 +1109,31 @@
   "core": false
  },
  {
+  "source_key": "ec_mdr_news",
+  "source_name": "European Commission - medical devices, latest updates (MDR)",
+  "country": "EU",
+  "finding_type": "EU regulatory news",
+  "external_id": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en | Update – new manufacturer incident report PDF file (SB 11154) and important information about which MIR 7.3.1. versions are accepted from 1st May 2026",
+  "title": "Update – new manufacturer incident report PDF file (SB 11154) and important information about which MIR 7.3.1. versions are accepted from 1st May 2026",
+  "product": "",
+  "manufacturer": "",
+  "event_date": "2026-05-07",
+  "summary": "News published by the European Commission (medical devices sector): Update – new manufacturer incident report PDF file (SB 11154) and important information about which MIR 7.3.1. versions are accepted from 1st May 2026. Open the link for the full text.",
+  "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en",
+  "relevance": "Regulatory news (not product-specific)",
+  "competitor": null,
+  "language": "en",
+  "first_seen_at": "2027-01-02T06:12:03+00:00",
+  "review_status": "Draft - not reviewed",
+  "event_kind": null,
+  "id": 335,
+  "matched_terms": [],
+  "is_baseline": true,
+  "is_new": false,
+  "changed_at_source": false,
+  "core": false
+ },
+ {
   "source_key": "fda_maude",
   "source_name": "FDA adverse event reports (MAUDE, via openFDA)",
   "country": "USA",
@@ -1086,14 +1145,15 @@
   "event_date": "2026-05-06",
   "summary": "Malfunction report received by the FDA on 2026-05-06 (event date given in the report: 2026-04-21). Device: DRYTEX ECONOMY HINGE KNEE, WRAP, POP, XS (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO, LLC, FDA product code ITQ. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"THE PROXIMAL VELCRO ON A HINGE KNEE BRACE RIPPED VERTICALLY ALONG THE FULL LENGTH OF THE SEAM.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=25092930",
-  "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Malfunction",
   "id": 16,
   "matched_terms": [
+   "brace",
    "DJO"
   ],
   "is_baseline": true,
@@ -1138,16 +1198,42 @@
   "event_date": "2026-04-24",
   "summary": "Injury report received by the FDA on 2026-04-24 (event date given in the report: 2026-04-01). Device: PROCARE (HINGED KNEE SUPPORT,M), manufacturer DJO LLC, FDA product code ITQ. Device problem: Patient Device Interaction Problem. Patient problem: Abrasion. Reported text: \"IT WAS REPORTED THAT THE HINGE OF THE BRACE POPPED THROUGH THE STITCHING OF THE MATERIAL RUBBING THE PATIENTS LEG CAUSING THE PATIENT TO BLEED, THE PATIENT SOUGHT MEDICAL ATTENTION AND RECEIVED FIST AID.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=24990884",
-  "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Injury",
   "id": 17,
   "matched_terms": [
+   "knee support",
    "DJO"
   ],
+  "is_baseline": true,
+  "is_new": false,
+  "changed_at_source": false,
+  "core": false
+ },
+ {
+  "source_key": "ec_mdr_news",
+  "source_name": "European Commission - medical devices, latest updates (MDR)",
+  "country": "EU",
+  "finding_type": "EU regulatory news",
+  "external_id": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en | Update - New manufacturer incident report XSD files and XSL files (SB 11154)",
+  "title": "Update - New manufacturer incident report XSD files and XSL files (SB 11154)",
+  "product": "",
+  "manufacturer": "",
+  "event_date": "2026-04-23",
+  "summary": "News published by the European Commission (medical devices sector): Update - New manufacturer incident report XSD files and XSL files (SB 11154). Open the link for the full text.",
+  "url": "https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance/pmsv-reporting-forms_en",
+  "relevance": "Regulatory news (not product-specific)",
+  "competitor": null,
+  "language": "en",
+  "first_seen_at": "2027-01-02T06:12:03+00:00",
+  "review_status": "Draft - not reviewed",
+  "event_kind": null,
+  "id": 336,
+  "matched_terms": [],
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
@@ -1366,7 +1452,7 @@
   "summary": "Malfunction report received by the FDA on 2026-03-17 (event date given in the report: 2026-03-03). Device: DONJOY DRYTEX ECONOMY HINGED KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO, LLC, FDA product code ITQ. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"DME [DURABLE MEDICAL EQUIPMENT] WAS DISPENSED ON [REDACTED] AND THE STITCHING ON THE HINGES WORE OUT AND THE METAL PART IS POKING THROUGH.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=24616759",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -1374,6 +1460,7 @@
   "id": 18,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -1474,7 +1561,7 @@
   "event_date": "2026-02-10",
   "summary": "Malfunction report received by the FDA on 2026-02-10 (event date given in the report: 2026-01-27). Device: AIRCAST AIRSELECT, SHORT, LARGE (ORTHOSIS, CORRECTIVE SHOE), manufacturer DJO, LLC, FDA product code KNP. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"FITTED AND PROVIDED A LARGE SHORT AIRCAST BOOT TO PATIENT IN THE CLINIC. AS PATIENT WALKED OUT OF THE ROOM WITH THE BOOT, PATIENT STATES SHE HEARD A POP AND THE BOTTOM OF THE BOOT CAME OUT. NEW LARGE AIRCAST SHORT BOOT REFITTED AND GIVEN TO PATIENT.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=24303646",
-  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "relevance": "Ankle product",
   "competitor": "Aircast",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
@@ -1482,6 +1569,7 @@
   "event_kind": "Malfunction",
   "id": 19,
   "matched_terms": [
+   "airselect",
    "orthosis",
    "Aircast",
    "DJO"
@@ -1489,7 +1577,7 @@
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "ec_mdr_news",
@@ -1582,7 +1670,7 @@
   "summary": "Malfunction report received by the FDA on 2026-01-08 (event date given in the report: 2025-12-04). Device: PROCARE 20\" UNIV BASIC KNEE SPLINT (ORTHOSIS, LIMB BRACE), manufacturer DJO LLC, FDA product code IQI (Orthosis, Limb Brace). Patient problem: Abrasion, Unspecified Infection. Reported text: \"PATIENT WHO HAS BEEN THROUGH SEVERAL SURGERIES FOR AN INFECTED TOTAL KNEE REPLACEMENT SHOWED STAFF THAT THE METAL BARS IN THE BACK OF HIS KNEE IMMOBILIZER WERE NOT COMPLETELY ENCLOSED IN THE BRACE. THEY WERE STARTING TO CAUSE ABRASIONS ON THE BACK OF HIS LEG WHICH COULD INCREASE…\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=24003605",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -1610,14 +1698,16 @@
   "event_date": "2026-01-08",
   "summary": "Malfunction report received by the FDA on 2026-01-08 (event date given in the report: 2025-12-15). Device: DONJOY TELESCOPING TROM ADVANCE COOL (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO, LLC, FDA product code ITQ. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"I WAS FITTING A PATIENT FOR A KNEE TROM [TOTAL RANGE OF MOTION] AND THE STRAP RIPPED AS I WAS UNFASTENING THE VELCRO. DME [DURABLE MEDICAL EQUIPMENT] WAS TAKEN OUT OF SERVICE, AND ANOTHER TROM WAS ISSUED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=24003007",
-  "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Malfunction",
   "id": 20,
   "matched_terms": [
+   "brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -1746,13 +1836,15 @@
   "summary": "Injury report received by the FDA on 2025-11-07 (event date given in the report: 2025-10-09). Device: EXOS (WRIST BRACE W/BOA, BLK, LT, M), manufacturer DJO LLC, FDA product code IQI (Orthosis, Limb Brace). Device problem: Patient Device Interaction Problem. Patient problem: Skin Inflammation/ Irritation. Reported text: \"IT WAS REPORTED THAT THE PATIENT SUSTAINED AN ALLERGIC REACTION CAUSED BY AN EXOS PRODUCT.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=23504043",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Injury",
   "id": 22,
   "matched_terms": [
+   "limb brace",
+   "orthosis",
    "wrist brace",
    "DJO"
   ],
@@ -1782,6 +1874,7 @@
   "id": 6,
   "matched_terms": [
    "ankle",
+   "cam walker",
    "brace"
   ],
   "is_baseline": true,
@@ -1802,7 +1895,7 @@
   "summary": "Recall by DJO, LLC, started 2025-09-25 (posted by the FDA 2025-11-26). Product: Cold Form Wrap: Back, REF: DP163CT03-BLK-L,XL, and Shoulder, REF: DP163CT02. FDA product code IME. Reason given: The IFU (Information for Use) on the wrap instructs the user to heat the hot and cold compression wrap in the microwave for 3 minutes, which may cause the wrap to leak or break at the seams and/or reach temperatures capable of causing a second degree burn.. Root cause recorded by the FDA: Labeling Change Control. Status: Open, Classified. Recall event 97610.",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=216105",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:27:15+00:00",
   "review_status": "Draft - not reviewed",
@@ -1828,14 +1921,16 @@
   "event_date": "2025-08-26",
   "summary": "Malfunction report received by the FDA on 2025-08-26 (event date given in the report: 2025-08-22). Device: DONJOY TELESCOPING TROM ADVANCE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO, LLC, FDA product code ITQ. Device problem: Material Split, Cut or Torn. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"I WAS FITTING A PATIENT WITH A TROM [TOTAL RANGE OF MOTION] KNEE BRACE AND THE STRAPS RIPPED AS I UNDID THE VELCRO. DME [DURABLE MEDICAL EQUIPMENT] WAS UNSAFE TO DISPENSE TO A PATIENT.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=22893418",
-  "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Malfunction",
   "id": 23,
   "matched_terms": [
+   "brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -1939,7 +2034,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-22 (event date given in the report: 2025-04-02). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE FAILED TO LOCK ON ONE SIDE OF THE BRACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21886966",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -1947,6 +2042,7 @@
   "id": 28,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -1967,7 +2063,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-22 (event date given in the report: 2025-04-04). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LATERAL HINGE DOES NOT STAY IN LOCKED POSITION ANYMORE AFTER A SHORT TIME OF USE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21886962",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -1975,6 +2071,7 @@
   "id": 27,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -1995,7 +2092,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-22 (event date given in the report: 2025-04-02). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE FAILED TO LOCK ON ONE SIDE OF THE BRACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21886961",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2003,6 +2100,7 @@
   "id": 26,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2023,7 +2121,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-22 (event date given in the report: 2025-04-02). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE IS HAVING ISSUES WITH THE RIGHT SIDE HINGE. WHEN THEY ENGAGE THE LOCK SWITCH, THE HINGE DOES NOT LOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21886958",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2031,6 +2129,7 @@
   "id": 25,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2051,7 +2150,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-22 (event date given in the report: 2025-03-26). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED BUTTON IS NOT HOLDING THE HINGE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21886954",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2059,6 +2158,7 @@
   "id": 24,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2079,7 +2179,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-04 (event date given in the report: 2025-03-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE IT WAS REPORTED THAT THE BRACE HAS DEFECTIVE LOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21780977",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2087,6 +2187,7 @@
   "id": 34,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2107,7 +2208,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-04 (event date given in the report: 2025-03-19). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING MECHANISM ON ONE OF THE HINGES BROKE AND WILL NOT LOCK ONE SIDE OF THE BRACE WHICH THE PATIENT NEEDS POST-OP. (RED BUTTON FAILURE).\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21780972",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2115,6 +2216,7 @@
   "id": 33,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2135,7 +2237,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-04 (event date given in the report: 2025-03-13). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE LOCKING MECHANISM BROKE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21780964",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2143,6 +2245,7 @@
   "id": 32,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2163,7 +2266,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-04 (event date given in the report: 2025-03-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE IT WAS REPORTED THAT THE BRACE HAS DEFECTIVE LOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21780961",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2171,6 +2274,7 @@
   "id": 31,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2191,7 +2295,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-04 (event date given in the report: 2025-03-25). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED BUTTON IS NOT HOLDING THE HINGE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21780959",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2199,6 +2303,7 @@
   "id": 30,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2219,7 +2324,7 @@
   "summary": "Malfunction report received by the FDA on 2025-04-04 (event date given in the report: 2025-03-24). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING BUTTON WILL NOT STAY LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21780938",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2227,6 +2332,7 @@
   "id": 29,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2246,7 +2352,7 @@
   "event_date": "2025-03-26",
   "summary": "Injury report received by the FDA on 2025-03-26 (event date given in the report: 2025-02-18). Device: MOLDING CAST / ARIZONA AFO (ORTHOSIS, LIMB BRACE), manufacturer THE ORTHOTIC GROUP, INC., FDA product code IQI (Orthosis, Limb Brace). Patient problem: Burn(s). Reported text: \"THE SOCK THEY PUT ON MY RIGHT LEG TO MAKE A MOLD FOR ANKLE BRACE CONTAINED CHEMICALS THAT BURNED A RING AROUND MY LEG.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21700463",
-  "relevance": "Similar product (orthosis, bandage or tape)",
+  "relevance": "Ankle product",
   "competitor": null,
   "language": "en",
   "first_seen_at": "2027-01-01T06:00:23+00:00",
@@ -2254,6 +2360,8 @@
   "event_kind": "Injury",
   "id": 297,
   "matched_terms": [
+   "afo",
+   "brace",
    "limb brace",
    "orthosis",
    "orthotic"
@@ -2261,7 +2369,7 @@
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "fda_maude",
@@ -2276,7 +2384,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-18 (event date given in the report: 2025-02-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING MECHANISM EITHER DOESN'T STAY ENGAGED OR EFFECTIVELY KEEP THE ROM IN PLACE\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21638836",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2284,6 +2392,7 @@
   "id": 36,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2304,7 +2413,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-18 (event date given in the report: 2025-02-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING MECHANISM EITHER DOESN'T STAY ENGAGED OR EFFECTIVELY KEEP THE ROM IN PLACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21638655",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2312,6 +2421,7 @@
   "id": 35,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2332,7 +2442,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-24). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE WILL NOT LOCK OUT, NO ONE WAS INJURED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590335",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2340,6 +2450,7 @@
   "id": 46,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2360,7 +2471,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-27). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK WILL NOT STAY ENGAGED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590334",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2368,6 +2479,7 @@
   "id": 45,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2388,7 +2500,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING BUTTON ON THE LEFT SIDE BECOMES DISENGAGED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590333",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2396,6 +2508,7 @@
   "id": 44,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2416,7 +2529,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE WON'T STAY LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590332",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2424,6 +2537,7 @@
   "id": 43,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2444,7 +2558,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-18). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK KEEPS UNLOCKING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590331",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2452,6 +2566,7 @@
   "id": 42,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2472,7 +2587,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-26). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED DROP LOCK WILL LOCK THEN WHEN PATIENT UP AND MOVING IT UNLOCKS ON OWN WON'T STAY LOCKED ANYMORE AFTER A SHORT TIME OF USE. NO INJURY, FALL NOR OTHER SIDE EFFECT CAUSED DBY THIS FAILURE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590330",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2480,6 +2595,7 @@
   "id": 41,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2500,7 +2616,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-26). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED STOP IS SLIPPING OUT WHEN THE PATIENT WAS WALKING AT TIMES. PATIENT NOT INJURED AND IT ONLY HAPPENED ON ONE SIDE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590329",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2508,6 +2624,7 @@
   "id": 40,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2528,7 +2645,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-21). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED ROM LOCK DOES NOT STAY ENGAGED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590328",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2536,6 +2653,7 @@
   "id": 39,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2556,7 +2674,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-17). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING MECHANISM WON'T STAY LOCKED ANYMORE AFTER A SHORT TIME OF USE. NO INJURY OR DISCOMFORT TO PATIENT. ONLY ISSUE WAS ONE SIDE WOULDN'T STAY LOCKED ANYMORE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590327",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2564,6 +2682,7 @@
   "id": 38,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2584,7 +2703,7 @@
   "summary": "Malfunction report received by the FDA on 2025-03-12 (event date given in the report: 2025-02-26). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK IS BROKEN AND WON'T STAY IN PLACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21590326",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2592,6 +2711,7 @@
   "id": 37,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2612,7 +2732,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-26 (event date given in the report: 2025-02-14). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED BUTTON NO LONGER STAYING LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21475158",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2620,6 +2740,7 @@
   "id": 52,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2640,7 +2761,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-26 (event date given in the report: 2025-02-11). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED: THAT THE FLEXION ROM STOPS WON'T STAY IN PLACE AND POP OUT WHEN WALKING ANYMORE AFTER 1 MONTH AND 12 DAYS OF USE. NO INJURIES CAUSED TO THE PATIENT.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21475143",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2648,6 +2769,7 @@
   "id": 51,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2668,7 +2790,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-26 (event date given in the report: 2025-02-14). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE DROPLOCK ON THE HINGES IS SLIPPING AND NOT STAYING LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21475132",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2676,6 +2798,7 @@
   "id": 50,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2696,7 +2819,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-26 (event date given in the report: 2025-02-11). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED: THAT \"THE LOCK FAILS UNDER EVEN SLIGHT PRESSURE. BRACE LOCKS IN EXTENSION BUT UNLOCKS DURING AMBULATION, UNLOCKS WHEN ANY TYPE OF PRESSURE IS APPLIED.''\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21475128",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2704,6 +2827,7 @@
   "id": 49,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2724,7 +2848,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-26 (event date given in the report: 2025-02-06). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED: THAT THE RED ROM LOCK BUTTON WILL NOT STAY LOCKED - FAULTY PARTS- NO INJURY SUSTAINED DUE TO MALFUNCTION.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21475104",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2732,6 +2856,7 @@
   "id": 48,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2752,7 +2877,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-26 (event date given in the report: 2025-02-04). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED: \"PATIENT COMPLAINED OF THE HINGE ON THE BRACE COMING UNLOCKED FROM EXTENSION ESPECIALLY WHEN HE WAS SLEEPING. UPON EXAMINATION, THE BRACE HINGE UNLOCKS WITH VERY MILD FORCE OF FLEXION, HINGE WON'T STAY IN LOCKED POSITION.''\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21475083",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2760,6 +2885,7 @@
   "id": 47,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2807,7 +2933,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-12 (event date given in the report: 2025-01-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING SWITCH NOT HOLDING LOCK. PATIENT SAID HE HASN'T HIT IT OR ANYTHING, JUST UNLOCKS IT TO SIT DOWN AND WHEN HE LOCKS IT AGAIN TO STAND UP IT BECOMES UNLOCKED ON ITS OWN. (RED BUTTON FAILURE).\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21370794",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2815,6 +2941,7 @@
   "id": 55,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2835,7 +2962,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-12 (event date given in the report: 2025-01-15). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE LOCKOUT BROKE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21370551",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2843,6 +2970,7 @@
   "id": 54,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2863,7 +2991,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-12 (event date given in the report: 2025-01-28). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING MECHANISM WAS NOT WORKING ON THE BRACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21370548",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2871,6 +2999,7 @@
   "id": 53,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2891,7 +3020,7 @@
   "summary": "Malfunction report received by the FDA on 2025-02-07 (event date given in the report: 2025-01-13). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK BUTTON IS BROKEN, COULD LOCK IT BUT ONCE SHE STOOD UP IT WOULD AUTOMATICALLY UNLOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21339784",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -2899,6 +3028,7 @@
   "id": 56,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -2918,7 +3048,7 @@
   "event_date": "2025-01-22",
   "summary": "Injury report received by the FDA on 2025-01-22 (event date given in the report: 2024-09-04). Device: CUSTOM ORTHOTICS (ORTHOSIS, LIMB BRACE), manufacturer FORWARD MOTION MEDICAL SYSTEMS, FDA product code IQI (Orthosis, Limb Brace). Patient problem: Pain. Reported text: \"I HAVE BEEN FOLLOWED AS A PATIENT WITH AN ANKLE/FOOT PROBLEM BY DR. (B)(6). CUSTOM ORTHOTICS WERE MADE THROUGH (B)(6). THE INITIAL SET OF ORTHOTICS WAS MADE CAUSE MY FOOT TO OVER PRONATE LEADING TO SEVERE PAIN AND DID NOT SUPPORT THE BUNION CAUSING INCREASE PAIN. A REPEAT VISIT…\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21219241",
-  "relevance": "Similar product (orthosis, bandage or tape)",
+  "relevance": "Other product, but its full text names the ankle",
   "competitor": null,
   "language": "en",
   "first_seen_at": "2027-01-01T06:00:23+00:00",
@@ -2933,7 +3063,7 @@
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "fda_maude",
@@ -2947,7 +3077,7 @@
   "event_date": "2025-01-22",
   "summary": "Injury report received by the FDA on 2025-01-22 (event date given in the report: 2024-09-04). Device: CUSTOM ORTHOTICS (ORTHOSIS, LIMB BRACE), manufacturer FORWARD MOTION MEDICAL SYSTEMS, FDA product code IQI (Orthosis, Limb Brace). Patient problem: Pain, External Prosthetic Device Pain. Reported text: \"I HAVE BEEN FOLLOWED AS A PATIENT WITH A ANKLE/FOOT PROBLEM BY DR. (B)(6). CUSTOM ORTHOTICS WERE MADE THROUGH (B)(6). THE INITIAL SET OF ORTHOTICS WAS MADE CAUSE MY FOOT TO OVER PRONATE LEADING TO SEVERE PAIN AND DID NOT SUPPORT THE BUNION CAUSING INCREASE PAIN. A REPEAT VISIT T…\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21219229",
-  "relevance": "Similar product (orthosis, bandage or tape)",
+  "relevance": "Other product, but its full text names the ankle",
   "competitor": null,
   "language": "en",
   "first_seen_at": "2027-01-01T06:00:23+00:00",
@@ -2962,7 +3092,7 @@
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "fda_maude",
@@ -2976,7 +3106,7 @@
   "event_date": "2025-01-22",
   "summary": "Injury report received by the FDA on 2025-01-22 (event date given in the report: 2024-09-04). Device: CUSTOM ORTHOTICS (ORTHOSIS, LIMB BRACE), manufacturer FORWARD MOTION MEDICAL SYSTEMS, FDA product code IQI (Orthosis, Limb Brace). Patient problem: Pain. Reported text: \"I HAVE BEEN FOLLOWED AS A PATIENT WITH A ANKLE/FOOT PROBLEM BY DR. (B)(6). CUSTOM ORTHOTICS WERE MADE THROUGH (B)(6). THE INITIAL SET OF ORTHOTICS WAS MADE CAUSE MY FOOT TO OVER PRONATE LEADING TO SEVERE PAIN AND DID NOT SUPPORT THE BUNION CAUSING INCREASE PAIN. A REPEAT VISIT T…\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21219206",
-  "relevance": "Similar product (orthosis, bandage or tape)",
+  "relevance": "Other product, but its full text names the ankle",
   "competitor": null,
   "language": "en",
   "first_seen_at": "2027-01-01T06:00:23+00:00",
@@ -2991,7 +3121,7 @@
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "fda_maude",
@@ -3006,7 +3136,7 @@
   "summary": "Malfunction report received by the FDA on 2025-01-14 (event date given in the report: 2024-12-27). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"THERE IS A BROKEN HINGE THAT KEEPS THE KNEE LOCKED AT ZERO. THE LOCK WON'T STAY LOCKED AT ZERO, BUT IT WILL LOCK AT OTHER ANGLES. I THINK THE GEARS AT THE ZERO MARK ARE BROKEN SO IT WON'T HOLD THE BRACE IN THE LOCKED POSITION.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21154542",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3014,6 +3144,7 @@
   "id": 59,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3034,7 +3165,7 @@
   "summary": "Malfunction report received by the FDA on 2025-01-14 (event date given in the report: 2024-12-30). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"PATIENT HAD BRACE FOR 2 MONTHS - RED LOCKING BUTTON WILL NOT STAY ENGAGED, NO INJURIES REPORTED.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21154541",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3042,6 +3173,7 @@
   "id": 58,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3062,7 +3194,7 @@
   "summary": "Malfunction report received by the FDA on 2025-01-14 (event date given in the report: 2024-12-17). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \" HINGES ARE STICKING AND ONE SIDE WON'T UNLOCK.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21154540",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3070,6 +3202,7 @@
   "id": 57,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3090,7 +3223,7 @@
   "summary": "Malfunction report received by the FDA on 2025-01-06 (event date given in the report: 2024-12-11). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"THE SAFETY LOCK WILL NOT STAY ENGAGED (RED BUTTON PROBLEM).\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21087355",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3098,6 +3231,7 @@
   "id": 63,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3118,7 +3252,7 @@
   "summary": "Malfunction report received by the FDA on 2025-01-06 (event date given in the report: 2024-12-12). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"THE RED LOCK BUTTON FOR EXTENSION ON THE BRACE WOULD NOT LOCK INTO PLACE.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21087350",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3126,6 +3260,7 @@
   "id": 62,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3146,7 +3281,7 @@
   "summary": "Malfunction report received by the FDA on 2025-01-06 (event date given in the report: 2024-12-16). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"PATIENT HAD BRACE 1 MONTH - RED LOCKING BUTTON WILL NOT HOLD - NO INJURY SUSTAINED DUE TO MALFUNCTION\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21087346",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3154,6 +3289,7 @@
   "id": 61,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3174,7 +3310,7 @@
   "summary": "Malfunction report received by the FDA on 2025-01-06 (event date given in the report: 2024-12-16). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"RED LOCK SWITCH IS SLIPPING OUT OF POSITION AND THE BRACE WILL NOT STAY LOCKED\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21087345",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3182,6 +3318,7 @@
   "id": 60,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3202,7 +3339,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-27 (event date given in the report: 2024-12-09). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"THE LOCKING MECHANISM WITH REPETITIVE MOVEMENT (WALKING) WILL JIGGLE LOOSE AND THE BRACE WILL UNLOCK\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21031126",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3210,6 +3347,7 @@
   "id": 71,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3230,7 +3368,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-27 (event date given in the report: 2024-12-04). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"ONE SIDE OF THE BRACE WAS NOT LOCKING\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21031125",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3238,6 +3376,7 @@
   "id": 70,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3258,7 +3397,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-27 (event date given in the report: 2024-12-10). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"RED LOCKING BUTTON WILL NOT HOLD. NO INJURY SUSTAINED DUE TO MALFUNCTION.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21031123",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3266,6 +3405,7 @@
   "id": 69,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3286,7 +3426,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-27 (event date given in the report: 2024-12-10). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"A DEFECTIVE SAFETY LOCK THAT WON'T STAY LOCKED IN PLACE WHEN BRACE IS BENT\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21031122",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3294,6 +3434,7 @@
   "id": 68,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3314,7 +3455,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-27 (event date given in the report: 2024-12-04). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"THE RED BOTTOM FLEXION/EXTENSION STOP WAS FAILING, THE BRACE CONTINUED TO UNLOCK WHILE PATIENT WAS AMBULATING IN THE POSTOP PERIOD. THE PATIENT NOTICED THE ISSUE THE FIRST WEEK OF USAGE. NO INJURIES AND THE PRODUCT HAS BEEN USED FOR 4 WEEKS\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21031121",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3322,6 +3463,7 @@
   "id": 67,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3342,7 +3484,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-27 (event date given in the report: 2024-12-06). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"SPRING ON SIDE PANEL IS MISSING\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21031120",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3350,6 +3492,7 @@
   "id": 66,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3370,7 +3513,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-27 (event date given in the report: 2024-12-10). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"THE LOCK ON LEFT SIDE OF BRACE WOULD NOT STAY LOCKED WITH WALKING ANYMORE AFTER 26 DAYS OF USE. I THINK THE LOCK IS RELATED TO THE RED LOCK BUTTON\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21031119",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3378,6 +3521,7 @@
   "id": 65,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3398,7 +3542,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-27 (event date given in the report: 2024-12-06). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT LOCK MECHANISM NOT STAYING IN A LOCKED POSITION - RED BUTTON.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=21031118",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3406,6 +3550,7 @@
   "id": 64,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3426,7 +3571,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-19 (event date given in the report: 2024-11-27). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCK INITIALLY LOCKS BUT IF ANY LOAD IS APPLIED TO THE BRACE IN THE SAGITTAL PLANE THE RED SWITCH WILL NOT KEEP THE BRACE LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20984408",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3434,6 +3579,7 @@
   "id": 75,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3454,7 +3600,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-19 (event date given in the report: 2024-11-26). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"PATIENT HAD BRACE 4 WEEKS - LOCK WILL NOT STAY ENGAGED (THE RED LOCKING BUTTON THAT WILL NOT STAY ENGAGED) - FAULTY PARTS- NO INJURY SUSTAINED DUE TO MALFUNCTION.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20984406",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3462,6 +3608,7 @@
   "id": 74,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3482,7 +3629,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-19 (event date given in the report: 2024-11-27). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED CLIP IS BROKEN.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20984402",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3490,6 +3637,7 @@
   "id": 73,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3510,7 +3658,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-19. Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE WILL NOT REMAIN LOCKED ANYMORE AND WILL COME UNDONE WITH LITTLE FORCE AFTER A SHORT TIME OF USE. I WOULD ASSUME THIS IS A PROBLEM WITH THE BUTTON/ MECHANICS OF THE HINGE. NO INJURY CAUSED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20984397",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3518,6 +3666,7 @@
   "id": 72,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3538,7 +3687,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-13 (event date given in the report: 2024-11-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT AFTER TWO WEEKS OF USE THE DROP LOCK WOULD NOT REMAIN IN THE LOCKED POSITION, WHILE AMBULATING THE HINGE WOULD UNLOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20931991",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3546,6 +3695,7 @@
   "id": 80,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3566,7 +3716,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-13 (event date given in the report: 2024-11-21). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE PATIENT STATED THE CLASP AND LOCK OUT MECHANISM IS BROKEN.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20931989",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3574,6 +3724,7 @@
   "id": 79,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3594,7 +3745,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-13 (event date given in the report: 2024-11-18). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED BUTTON WILL NOT STAY LOCKED AS PATIENT WAS AMBULATING. IT WAS COMING LOOSE/UNLOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20931985",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3602,6 +3753,7 @@
   "id": 78,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3622,7 +3774,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-13 (event date given in the report: 2024-10-16). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RANGE OF MOTION BUTTON IS FAILING/KEEPS COMING UNLOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20931984",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3630,6 +3782,7 @@
   "id": 77,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3650,7 +3803,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-13 (event date given in the report: 2024-11-08). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING SWITCH IS NOT STAYING ENGAGED SO THAT MAKE THE BRACE BENT WHEN IT'S SUPPOSED TO STAY ON ITS PLACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20931974",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3658,6 +3811,7 @@
   "id": 76,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3678,7 +3832,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-06 (event date given in the report: 2024-11-13). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING MECHANISM NOT STAYING LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20873113",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3686,6 +3840,7 @@
   "id": 83,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3706,7 +3861,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-06 (event date given in the report: 2024-11-13). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING MECHANISM NOT STAYING LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20872703",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3714,6 +3869,7 @@
   "id": 82,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3734,7 +3890,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-06 (event date given in the report: 2024-11-13). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING MECHANISM NOT STAYING LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20872622",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3742,6 +3898,7 @@
   "id": 81,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3762,7 +3919,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-03 (event date given in the report: 2024-11-15). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK ISN'T WORKING, IT WON'T STAY LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20839006",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3770,6 +3927,7 @@
   "id": 90,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3790,7 +3948,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-03 (event date given in the report: 2024-11-13). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE NOT STAYING LOCKED BECAUSE THE RED BUTTON IS NOT LOCKING THE BRACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20838812",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3798,6 +3956,7 @@
   "id": 89,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3818,7 +3977,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-03 (event date given in the report: 2024-11-12). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RANGE OF MOTION STOP HAS BROKEN OFF THE HINGE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20838673",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3826,6 +3985,7 @@
   "id": 88,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3846,7 +4006,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-03 (event date given in the report: 2024-11-13). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE CLIP IS BOUT TO BRAKE FROM THE BRACE AND ALSO THE RANGE OF MOTION LOCK IS NOT WORKING. THE BRACE DOES NOT LOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20838431",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3854,6 +4014,7 @@
   "id": 87,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3874,7 +4035,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-03 (event date given in the report: 2024-11-04). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING MECHANISM IS NOT WORKING, THEY ARE UNABLE TO LOCK THE BRACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20838426",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3882,6 +4043,7 @@
   "id": 86,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3902,7 +4064,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-03 (event date given in the report: 2024-11-07). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RANGE OF MOTION LOCK WILL NOT STAY LOCKED- FAULTY PARTS- NO INJURY SUSTAINED DUE TO MALFUNCTION.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20838425",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3910,6 +4072,7 @@
   "id": 85,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3930,7 +4093,7 @@
   "summary": "Malfunction report received by the FDA on 2024-12-03 (event date given in the report: 2024-11-11). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK DOESN'T LOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20838424",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3938,6 +4101,7 @@
   "id": 84,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3958,7 +4122,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-27 (event date given in the report: 2024-11-04). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE HAS DROPLOCK WITH A BROKEN LOCKOUT MECHANISM.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20803015",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3966,6 +4130,7 @@
   "id": 92,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -3986,7 +4151,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-27 (event date given in the report: 2024-11-06). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK WAS BROKEN.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20803012",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -3994,6 +4159,7 @@
   "id": 91,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4014,7 +4180,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-16 (event date given in the report: 2024-10-28). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING MECHANISM FOR THE XROM BRACE ISN'T WORKING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20701584",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4022,6 +4188,7 @@
   "id": 95,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4042,7 +4209,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-16 (event date given in the report: 2024-10-31). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"THE\" BRACE KEEPS UNLOCKING ON ITS OWN WHEN PATIENT WALKS.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20701581",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4050,6 +4217,7 @@
   "id": 94,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4070,7 +4238,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-16 (event date given in the report: 2024-10-31). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING MECHANISM NOT WORKING. IT WOULD FLEX EVEN IN THE LOCKED POSITION.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20701575",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4078,6 +4246,7 @@
   "id": 93,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4097,14 +4266,15 @@
   "event_date": "2024-11-07",
   "summary": "Injury report received by the FDA on 2024-11-07 (event date given in the report: 2024-10-14). Device: PROCARE (20\" UNIV BASIC KNEE SPLINT), manufacturer DJO LLC, FDA product code KYS. Device problem: Adverse Event Without Identified Device or Use Problem. Patient problem: Laceration(s). Reported text: \"IT WAS REPORTED THAT METAL BARS BROKE THROUGH THE STITCHING AND INTO PATIENTS SKIN, CAUSING THE SKIN TO BREAK AND BLEED OUT AND ONTO THE ORIGINAL PRODUCT, NEW PRODUCT WAS PROVIDED BECAUSE OF THE INITIAL INJURY. CLINIC DISCARDED THIS PRODUCT PRIOR TO THE REP VISIT WITH THE PATIEN…\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20627238",
-  "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "relevance": "Competitor: orthosis, brace, bandage or tape",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
   "event_kind": "Injury",
   "id": 96,
   "matched_terms": [
+   "splint",
    "DJO"
   ],
   "is_baseline": true,
@@ -4125,7 +4295,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-06 (event date given in the report: 2024-10-11). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING MECHANISM SPONTANEOUSLY UNLOCKS.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20617122",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4133,6 +4303,7 @@
   "id": 102,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4153,7 +4324,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-06 (event date given in the report: 2024-10-10). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT HINGE NOT LOCKING WHEN PLACED ON LOCK, RED BUTTON ISSUE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20616789",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4161,6 +4332,7 @@
   "id": 101,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4181,7 +4353,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-06 (event date given in the report: 2024-10-16). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK WILL NOT STAY LOCKED (RED BUTTON).\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20616767",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4189,6 +4361,7 @@
   "id": 100,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4209,7 +4382,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-06 (event date given in the report: 2024-10-21). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT ONE OF THE LOCKING MECHANISMS NO LONGER HOLDS AND THE HINGE WILL RANDOMLY UNLOCK. PATIENT HAD THE BRACE FOR 2 WEEKS BEFORE IT STOPPED WORKING. (PROBLEM WITH RED BUTTON)\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20616744",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4217,6 +4390,7 @@
   "id": 99,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4237,7 +4411,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-06 (event date given in the report: 2024-10-11). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT BRACE HAS A BROKEN LOCK (RED DROP LOCK).\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20616723",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4245,6 +4419,7 @@
   "id": 98,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4265,7 +4440,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-06 (event date given in the report: 2024-10-04). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED BUTTON FAILED AND THE BRACE WOULD NOT LOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20616405",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4273,6 +4448,7 @@
   "id": 97,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4293,7 +4469,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-05 (event date given in the report: 2024-10-16). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE RANGE OF MOTION IS NO LONGER WORKING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20614989",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4301,6 +4477,7 @@
   "id": 105,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4321,7 +4498,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-05 (event date given in the report: 2024-10-08). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE PATIENT HAD BRACE 3 WEEKS - RED LOCK BUTTON NOT HOLDING- FAULTY PARTS- NO INJURY SUSTAINED DUE TO MALFUNCTION.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20614543",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4329,6 +4506,7 @@
   "id": 104,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4349,7 +4527,7 @@
   "summary": "Malfunction report received by the FDA on 2024-11-05 (event date given in the report: 2024-10-18). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT ONE OF THE RED BUTTONS ON THE SIDE OF THE BRACE THAT LOCKS THE HINGE IN PLACE DOES NOT HOLD AND KEEPS POPPING UP.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20614323",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4357,6 +4535,7 @@
   "id": 103,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4377,7 +4556,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-30 (event date given in the report: 2024-10-02). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE/RED LOCK KEEPS UNLOCKING WHILE PATIENT IS AMBULATING AFTER A SHORT TIME OF USE. THE PATIENT'S MOM DID NOT INDICATE THAT ANY HARM WAS DONE, JUST THAT IT KEPT COMING UNLOCKED WHILE THE PATIENT WAS AMBULATING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20575055",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4385,6 +4564,7 @@
   "id": 106,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4434,7 +4614,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-23 (event date given in the report: 2024-09-26). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING MECHANISM ISN'T STAYING LOCKED ON THE BRACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20519317",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4442,6 +4622,7 @@
   "id": 109,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4462,7 +4643,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-23 (event date given in the report: 2024-10-01). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT ITEM FROM RED BUTTON SLIPS OUT OF THE LOCK POSITION WHEN PATIENT IS WALKING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20519073",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4470,6 +4651,7 @@
   "id": 108,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4490,7 +4672,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-23 (event date given in the report: 2024-10-01). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE ITEM SLIPS OUT OF THE LOCK POSITION WHEN PATIENT IS WALKING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20518837",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4498,6 +4680,7 @@
   "id": 107,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4545,7 +4728,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-04 (event date given in the report: 2024-09-18). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT ''BRACE WILL NOT ENGAGE (LOCK) INTO PRESET POSITIONS (RED BUTTON); JUST OUT OF THE BAG, BAG WAS DISCARDED. ONE DAY OF USE''.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20378303",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4553,6 +4736,7 @@
   "id": 114,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4573,7 +4757,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-04 (event date given in the report: 2024-09-17). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK ON THE HINGE IS NOT STAYING LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20378179",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4581,6 +4765,7 @@
   "id": 113,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4601,7 +4786,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-04 (event date given in the report: 2024-09-20). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"A PATIENT WAS IN IT FOR LESS THAN A WEEK AND THE LOCK BROKE.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20378019",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4609,6 +4794,7 @@
   "id": 112,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4629,7 +4815,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-04 (event date given in the report: 2024-09-11). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"LOCK DOES NOT STAY LOCKED\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20377670",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4637,6 +4823,7 @@
   "id": 111,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4657,7 +4844,7 @@
   "summary": "Malfunction report received by the FDA on 2024-10-04 (event date given in the report: 2024-09-12). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE WILL NOT LOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20377376",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4665,6 +4852,7 @@
   "id": 110,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4741,7 +4929,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-28 (event date given in the report: 2024-09-04). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"PATIENT SAID WHEN WALKING IN A LOCKED POSITION, BRACE UNLOCKS ITSELF. I TESTED ITEM HINGE IS MAIL FUNCTIONING (WHEN PATIENT WALKING WITH LOCKED BRACE IT DOES NOT STAY LOCKED).\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20329022",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4749,6 +4937,7 @@
   "id": 118,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4769,7 +4958,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-28 (event date given in the report: 2024-09-09). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"LENGTH EXTENDER WON'T LOCK IN PLACE\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20329021",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4777,6 +4966,7 @@
   "id": 117,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4797,7 +4987,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-28 (event date given in the report: 2024-09-05). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"PATIENT HAD 3 WEEKS - LOCKING MECHANISM DOES NOT STAY LOCKED- FAULTY PARTS- NO INJURY SUSTAINED DUE TO MALFUNCTION (RED BUTTON FAILURE)\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20329020",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4805,6 +4995,7 @@
   "id": 116,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4825,7 +5016,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-28 (event date given in the report: 2024-09-09). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"KEEPS UNLOCKING.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20329019",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4833,6 +5024,7 @@
   "id": 115,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4882,7 +5074,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-20 (event date given in the report: 2024-08-28). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE NOT STAYING LOCKED. WHEN IN LOCKED POSITION IF BRACE GIVEN AN EXTENSION FORCE FOLLOWED BY FLEXI ON IT WILL UNLOCK BRACE. RED BUTTON ISSUE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20274345",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4890,6 +5082,7 @@
   "id": 122,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4910,7 +5103,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-20 (event date given in the report: 2024-08-27). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"THE DROP LOCK IS SLIPPING OUT OF PLACE(RED BUTTON).\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20274344",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4918,6 +5111,7 @@
   "id": 121,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4938,7 +5132,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-20 (event date given in the report: 2024-08-30). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \" DROPLOCK DOESNT WANT TO KEEP LOCKED AFTER 3 WEEKS OF USE\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20274342",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4946,6 +5140,7 @@
   "id": 120,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4966,7 +5161,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-20 (event date given in the report: 2024-08-29). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \" THE LOCK WASN'T WORKING- WE TRIED IT AND WITH VERY LITTLE MANIPULATION IT CAME UNLOCKED, PATIENT HAD IT LESS THAN A WEEK.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20274341",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -4974,6 +5169,7 @@
   "id": 119,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -4994,7 +5190,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-09 (event date given in the report: 2024-08-14). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT A RED BUTTON FAILURE ONE HINGE WILL NOT STAY LOCKED WHEN THERE IS PRESSURE APPLIED TO THE BRACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20177227",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5002,6 +5198,7 @@
   "id": 126,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5022,7 +5219,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-09 (event date given in the report: 2024-08-13). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"LOCKING MECHANISM NOT STAYING LOCKED, RED BUTTON\".\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20177226",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5030,6 +5227,7 @@
   "id": 125,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5050,7 +5248,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-09 (event date given in the report: 2024-08-19). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED \" FAST BUTTON CAN NOT BE FIXED MOVE IT SLIGHTLY THEN TENON OPENED.\"\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20177224",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5058,6 +5256,7 @@
   "id": 124,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5078,7 +5277,7 @@
   "summary": "Malfunction report received by the FDA on 2024-09-09 (event date given in the report: 2024-08-21). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK, WILL NOT REMAIN IN LOCKED POSITION DURING USE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20177223",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5086,6 +5285,7 @@
   "id": 123,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5106,7 +5306,7 @@
   "summary": "Malfunction report received by the FDA on 2024-08-23 (event date given in the report: 2024-07-30). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE KEPT UNLOCKING (IT SEEMS TO BE THE RED BUTTON IS THE ISSUE). NO INJURIES.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20057761",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5114,6 +5314,7 @@
   "id": 129,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5134,7 +5335,7 @@
   "summary": "Malfunction report received by the FDA on 2024-08-23 (event date given in the report: 2024-08-05). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE WON'T STAY LOCKED AT 0 DEGREES,NO MORE INFORMATION PROVIDED BY ACCOUNT.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20057384",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5142,6 +5343,7 @@
   "id": 128,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5162,7 +5364,7 @@
   "summary": "Malfunction report received by the FDA on 2024-08-23 (event date given in the report: 2024-08-06). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED BUTTON LOCK ON ONE SIDE DID STAY LOCK. PROVIDER (MD) TRIED GETTING IT TO AS WELL AND COULD NOT GET IT TO STICK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=20057383",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5170,6 +5372,7 @@
   "id": 127,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5246,7 +5449,7 @@
   "summary": "Malfunction report received by the FDA on 2024-08-14 (event date given in the report: 2024-07-22). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"ROM LOCK WILL NOT STAY LOCKED (WHEN THE RED BUTTON DEPRESSES BUT DOES NOT PREVENT MOVEMENT OF THE HINGE)\". NO INJURIES.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19987486",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5254,6 +5457,7 @@
   "id": 131,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5274,7 +5478,7 @@
   "summary": "Malfunction report received by the FDA on 2024-08-14 (event date given in the report: 2024-07-26). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE PATIENT IS HAVING ISSUES WITH THE RED BUTTON KEEPING THE BRACE LOCKED. THE BUTTON IS DIFFICULT TO ENGAGE AND DISENGAGE AFTER A SHORT TIME OF USE. FORTUNATELY NO INJURY NOR DISCOMFORT WERE CAUSED. IT IS JUST THE FUNCTION OF THE BRACE AND SHE NEEDS TO BE A…\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19987483",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5282,6 +5486,7 @@
   "id": 130,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5302,7 +5507,7 @@
   "summary": "Malfunction report received by the FDA on 2024-08-09 (event date given in the report: 2024-07-11). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK ON ONE HINGE WILL NOT ENGAGE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19950648",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5310,6 +5515,7 @@
   "id": 132,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5329,7 +5535,7 @@
   "event_date": "2024-07-25",
   "summary": "Safety information published by the ANSM (France) for medical devices. Title in French, as published: \"Bas de contention et aide à la mobilité - Venotrain Discretion, Venotrain Ulcertec et Epitrain, Genutrain, Omontrain S, Omotrain, Lumbotrain - Bauerfeind AG\". The platform does not translate; the details are in French behind the link.",
   "url": "https://ansm.sante.fr/informations-de-securite/bas-de-contention-et-aide-a-la-mobilite-venotrain-discretion-venotrain-ulcertec-et-epitrain-genutrain-omontrain-s-omotrain-lumbotrain-bauerfeind-ag",
-  "relevance": "Competitor (other product)",
+  "relevance": "Competitor: orthosis, brace, bandage or tape",
   "competitor": "Bauerfeind",
   "language": "fr",
   "first_seen_at": "2027-01-01T06:30:24+00:00",
@@ -5337,6 +5543,10 @@
   "event_kind": null,
   "id": 332,
   "matched_terms": [
+   "epitrain",
+   "genutrain",
+   "lumbotrain",
+   "omotrain",
    "Bauerfeind"
   ],
   "is_baseline": true,
@@ -5443,7 +5653,7 @@
   "summary": "Malfunction report received by the FDA on 2024-07-13 (event date given in the report: 2024-06-14). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK MECHANISM UNLOCKS RANDOMLY AND HE CAN'T PROPERLY USE IT, PROBLEM WITH THE RED BUTTON.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19736588",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5451,6 +5661,7 @@
   "id": 134,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5471,7 +5682,7 @@
   "summary": "Malfunction report received by the FDA on 2024-07-13 (event date given in the report: 2024-06-18). Device: DONJOY (X-ROM POST-OP KNEE BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED BUTTON BROKE IN TWO.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19736587",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DonJoy",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5479,6 +5690,7 @@
   "id": 133,
   "matched_terms": [
    "knee brace",
+   "DonJoy",
    "DJO"
   ],
   "is_baseline": true,
@@ -5499,7 +5711,7 @@
   "summary": "Injury report received by the FDA on 2024-07-09 (event date given in the report: 2024-06-01). Device: UNIVERSAL RIGHT BRACE (ORTHOSIS, LIMB BRACE), manufacturer DJO, LLC., FDA product code IQI (Orthosis, Limb Brace). Patient problem: Numbness. Reported text: \"A HAND BRACE TO IMMOBILIZE MY HAND AND THUMB CAUSED NUMBNESS AFTER PROLONGED USE. DOCTOR PRESCRIBED THE BRACE TO BE WORN 23 HOURS PER DAY, ONLY TAKING IT OFF FOR SHOWERS OR OTHER ACTIVITIES THAT WOULD HAVE OTHERWISE GOTTEN THE PRODUCT WET/DIRTY.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19713777",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5558,7 +5770,7 @@
   "summary": "Malfunction report received by the FDA on 2024-06-29 (event date given in the report: 2024-05-28). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCKING MECHANISM IS FAILING IN KEEPING THE LOCK IN PLACE AFTER A SHORT TIME OF USE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19640114",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5641,7 +5853,7 @@
   "summary": "Malfunction report received by the FDA on 2024-06-08 (event date given in the report: 2024-05-20). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE DEFECTIVE LOCK WAS ON THE LATERAL SIDE OF HIS RIGHT KNEE AFTER 20 DAYS OF USE. WITH THE BRACE BEING LOCKED IN EXTENSION EVERY STEP HE TOOK THE BRACE WOULD UNLOCK. NO INJURIES, FALLS, ETC. OCCURRED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19494606",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5669,7 +5881,7 @@
   "summary": "Malfunction report received by the FDA on 2024-06-08 (event date given in the report: 2024-05-21). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE WOULD NOT LOCK IN EXTENSION. RED BUTTON ISSUE. BRACE WAS USED FOR 5 DAYS.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19494476",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5697,7 +5909,7 @@
   "summary": "Malfunction report received by the FDA on 2024-06-08 (event date given in the report: 2024-05-16). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE HAS A BROKEN LOCKING MECHANISM (RED BUTTON), NO INJURY SUSTAINED DUE TO MALFUNCTION.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19493843",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5725,7 +5937,7 @@
   "summary": "Malfunction report received by the FDA on 2024-06-07 (event date given in the report: 2024-05-15). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT OGGLE IS BROKEN AND WILL ADJUST ON ITS OWN AND SHIFT OUT OF PLACE WHILE PATIENT IS WALKING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19491320",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5750,10 +5962,10 @@
   "product": "PODOUS BOOT, REG, UNIV",
   "manufacturer": "DJO LLC",
   "event_date": "2024-06-07",
-  "summary": "Injury report received by the FDA on 2024-06-07 (event date given in the report: 2024-12-07). Device: PODOUS BOOT, REG, UNIV (ORTHOSIS, CORRECTIVE SHOE), manufacturer DJO LLC, FDA product code KNP. Device problem: Patient Device Interaction Problem. Patient problem: Pressure Sore/Ulcer, Tissue Breakdown. Reported text: \"IT WAS REPORTED THROUGH MEDWATCH REPORT THAT THE PATIENT SUSTAINED A UNSTAGEABLE PRESSURE INJURY (PI) DISCOVERED ON LEFT HEEL.\"",
+  "summary": "Injury report received by the FDA on 2024-06-07 (event date given in the report: 2024-12-07; it is later than the day of receipt). Device: PODOUS BOOT, REG, UNIV (ORTHOSIS, CORRECTIVE SHOE), manufacturer DJO LLC, FDA product code KNP. Device problem: Patient Device Interaction Problem. Patient problem: Pressure Sore/Ulcer, Tissue Breakdown. Reported text: \"IT WAS REPORTED THROUGH MEDWATCH REPORT THAT THE PATIENT SUSTAINED A UNSTAGEABLE PRESSURE INJURY (PI) DISCOVERED ON LEFT HEEL.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19491314",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5808,7 +6020,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-30 (event date given in the report: 2024-05-06). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE PATIENT HAD 1 MONTH 4 DAYS AND THE EXTENSION LOCK WON'T HOLD (RED BUTTON) NO INJURIES.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19432104",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5836,7 +6048,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-30 (event date given in the report: 2024-05-01). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT RED LOCK ON RIGHT SIDE WOULDN'T STAY LOCKED WHEN SHE DID EXERCISES AT PHYSICAL THERAPY AND IT UNLOCKED TWICE DURING AMBULATION.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19432103",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5864,7 +6076,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-30 (event date given in the report: 2024-05-03). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE BRACE WILL NOT STAY LOCKED IN EXTENSION. THE LOCK IS DEFECTIVE AND WILL COME UNLOCKED WHEN THE BRACE IS FLEXED, NO INJURIES/PAIN/DISCOMFORT REPORTED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19432100",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5892,7 +6104,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-23 (event date given in the report: 2024-04-26). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT PRODUCT DEFECT IN WHICH THE LOCK NO LONGER STAYS IN PLACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19388698",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5948,7 +6160,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-16 (event date given in the report: 2024-04-17). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RED LOCKING MECHANISM IS NOT STAYING LOCKED ANYMORE AFTER A SHORT TIME OF USE. IT WAS JUST THE RED PUSH LOCK THAT FAILED. NO INJURY OR DISCOMFORT.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19337940",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -5976,7 +6188,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-13 (event date given in the report: 2023-12-07). Device: PROCARE (ORTHOSIS, CORRECTIVE SHOE), manufacturer DJO, LLC, FDA product code KNP. Patient problem: Pressure Sore/Ulcer. Reported text: \"UNSTAGEABLE PRESSURE INJURY (PI) DISCOVERED ON LEFT HEEL, PROBABLE FROM MULTI PODOUS BOOT. IT IS SAID THE BOOT HAS PADDING THAT GETS WORN DOWN AND BECOMES HARD AND LACKS CUSHION TO PREVENT PRESSURE INJURIES. RECOMMEND NEW DESIGN/PADDING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19297654",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6004,7 +6216,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Urgent Field Safety Notice for EMPOWR 3D Knee System & EMPOWR P.S. Knee System by Encore Medical, LP (dba DJO Surgical). Product group: Non-active implants - bone surgery. BfArM reference 03340/24. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/11/2024/03340-24_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2027-01-01T06:13:33+00:00",
   "review_status": "Draft - not reviewed",
@@ -6058,7 +6270,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-07 (event date given in the report: 2024-04-09). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"THE REP REPORTED THAT THE LOCK IS BROKEN, THE BOTTOM IS VERY HARD TO OPERATE. IT DOES NOT CLICK DOWN EASILY OR RELEASE EASILY. THE PATIENT WAS NOT INJURIED, THEY JUST CAN NOT OPERATE THE BUTTON EASILY BECAUSE ITS SO HARD TO LOCK AND UNLOCK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19265627",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6086,7 +6298,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-07 (event date given in the report: 2024-04-10). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"CUSTOMER REPORTED THAT THE BRACKETS NO LONGER STICKING IN PLACE/ RED BUTTON NOT STAYING LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19265626",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6114,7 +6326,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-07 (event date given in the report: 2024-04-11). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"THE REP REPORTED THAT THE EXTENSION LOCK WONT HOLD- FAULTY PARTS- NO INJURY SUSTAINED DUE TO MALFUNCTION.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19265623",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6142,7 +6354,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-07 (event date given in the report: 2024-04-11). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"THE REP REPORTED THAT THE EXTENSION LOCK WONT HOLD- FAULTY PARTS- NO INJURY SUSTAINED DUE TO MALFUNCTION.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19265622",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6170,7 +6382,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-03 (event date given in the report: 2024-04-08). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"CUSTOMER REPORTED THAT THE HINGE BROKE/NOT STAYING LOCKED BECAUSE OF THE RED BUTTON.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19244324",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6198,7 +6410,7 @@
   "summary": "Malfunction report received by the FDA on 2024-05-03 (event date given in the report: 2024-04-04). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"CUSTOMER REPORTED THAT THE SIDE DOESN'T LOCK, NO INJURIES.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19244320",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6226,7 +6438,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-30 (event date given in the report: 2024-04-05). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"CUSTOMER REPORTED THAT THE LOCKING MECHANISM ON THE LEFT SIDE WOULD NOT STAY IN PLACE ANYMORE AFTER A SHORT TIME OF USE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19218415",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6254,7 +6466,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-30 (event date given in the report: 2024-04-01). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"CUSTOMER REPORTED THAT \"HINGE DOES NOT LOCK\". NO INJURIES.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19218413",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6309,7 +6521,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-20 (event date given in the report: 2024-03-27). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE HAS A BAD RED BUTTON THAT IS VERY HARD TO OPERATE AND STICKS.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19149813",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6337,7 +6549,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-20 (event date given in the report: 2024-03-21). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE WOULDN'T STAY LOCKED WHILE AMBULATING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19149811",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6365,7 +6577,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-20 (event date given in the report: 2024-03-21). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE WOULDN'T STAY LOCKED WHILE AMBULATING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19149810",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6393,7 +6605,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-20 (event date given in the report: 2024-03-27). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion; No Apparent Adverse Event. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE EXT LOCK MECHANISM NOT FUNCTIONING PROPERLY.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19149807",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6421,7 +6633,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-20 (event date given in the report: 2024-03-29). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE CLOCK LOCK DOES NOT WORK.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19149806",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6449,7 +6661,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-20 (event date given in the report: 2024-03-22). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT ONE OF THE LATERAL LOCKS WILL NOT LATCH/STAY ON ONE SIDE OF THE BRACE ANYMORE AFTER 3 DAYS OF USE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19149789",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6477,7 +6689,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-20 (event date given in the report: 2024-03-25). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK BOTTOM DOESN'T WORK NO MORE, IT DOESN'T STAY LOCKED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19149781",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6505,7 +6717,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-16 (event date given in the report: 2024-03-18). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THATTHE LEFT SIDE OF BRACE WOULD NOT STAY LOCKED WHEN HE WOULD DO A STRAIGHT LEG RAISE ANYMORE AFTER 1 MONTH AD 18 DAYS OF USE. THIS BRACE DID NOT CAUSE ANY BRUISING TO THE PATIENT'S LEG OR ANY SKIN BREAKDOWN.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19122355",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6533,7 +6745,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-14 (event date given in the report: 2024-03-15). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT DEFECTIVE POST-OP KNEE, THE HINGE DOESN'T LOCK ANYMORE & THAT AFTER ONLY 4 WEEKS. RED BUTTON ISSUE THAT CANNOT KEEP THE FLEXION & EXTENSION LUCK\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19103059",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6561,7 +6773,7 @@
   "summary": "Malfunction report received by the FDA on 2024-04-14 (event date given in the report: 2024-03-15). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE ITEM HAS A BROKEN HINGE THAT WILL NOT LOCK. RED BUTTON NOT FUNCTIONING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=19103058",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6596,6 +6808,7 @@
   "event_kind": "Injury",
   "id": 9,
   "matched_terms": [
+   "air walker",
    "ankle",
    "brace"
   ],
@@ -6671,7 +6884,7 @@
   "summary": "Malfunction report received by the FDA on 2024-03-21 (event date given in the report: 2024-02-22). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE LOCK MECHANISM NOT STAYING LOCKED WHEN IN USE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18956384",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6699,7 +6912,7 @@
   "summary": "Malfunction report received by the FDA on 2024-03-11 (event date given in the report: 2024-01-02). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT KNEE BRACE THAT HAS A TOP PLASTIC CLASP THAT IS BROKEN AND THE HINGE IS NOT HOLDING.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18882660",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6727,7 +6940,7 @@
   "summary": "Malfunction report received by the FDA on 2024-02-16 (event date given in the report: 2024-01-17). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THERE IS FAULTY LOCK ON THE BRACE.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18727847",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6755,7 +6968,7 @@
   "summary": "Malfunction report received by the FDA on 2024-02-16 (event date given in the report: 2024-01-23). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE RANGE OF MOTION RED TAB BROKE OFF.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18727845",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6782,7 +6995,7 @@
   "event_date": "2024-02-15",
   "summary": "TGA Action ID RC-2024-RN-00118-1. Recall / Consumer level / hazard classification Class II, by Orthotic & Prosthetic Centre Pty Ltd. Product: Spry KAFO, Spry Vector Custom, SpryStep Original Custom and Spry Flex Custom Reference numbers: 17VKCUSX, 17VKCUS, 17V1030, 17C1000, 17C2000, 17C2040, 17V2031, 17V1033, 17V2030, 17V2033, 17V1031 ARTG 117391 (Orthotic & Prosthetic Centre Pty Ltd - Orthosis, leg, knee, unit). ARTG number 117391. Reason given: Due to a vacuum system leak, there is the possibility that air pockets exist between the layers of material that may cause the strut to completely break or fracture, resulting in a potential loss of balance and/or potential of a fall. No serious injuries and/or deaths have occurred due to the failure mode associated with this defect.. Action commenced 2024-02-15.",
   "url": "https://www.tga.gov.au/safety/recalls-and-other-market-actions/database-recalls-product-alerts-and-product-corrections-drac",
-  "relevance": "Similar product (orthosis, bandage or tape)",
+  "relevance": "Ankle product",
   "competitor": null,
   "language": "en",
   "first_seen_at": "2026-12-15T13:48:44+00:00",
@@ -6790,13 +7003,14 @@
   "event_kind": null,
   "id": 280,
   "matched_terms": [
+   "kafo",
    "orthosis",
    "orthotic"
   ],
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "fda_maude",
@@ -6811,7 +7025,7 @@
   "summary": "Malfunction report received by the FDA on 2024-02-12 (event date given in the report: 2024-01-11). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"OUT OF THE BOX, THE FLEXION LIMITER WON'T STAY PUT ON ONE SIDE''.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18685015",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6839,7 +7053,7 @@
   "summary": "Malfunction report received by the FDA on 2024-02-12 (event date given in the report: 2024-01-11). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT \"OUT OF THE BOX, THE FLEXION LIMITER WON'T STAY PUT ON ONE SIDE''\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18684480",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6867,7 +7081,7 @@
   "summary": "Malfunction report received by the FDA on 2024-01-10 (event date given in the report: 2023-12-19). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT RED BUTTON IS ALLEGEDLY LOOSE. NO INJURY REPORTED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18486297",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6895,7 +7109,7 @@
   "summary": "Malfunction report received by the FDA on 2024-01-10 (event date given in the report: 2023-12-13). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT RED BUTTON ALLEGEDLY KEEPS UNLOCKING ITSELF WHEN LOCKED AFTER A SHORT TIME OF USE. NO INJURY REPORTED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18486296",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6923,7 +7137,7 @@
   "summary": "Malfunction report received by the FDA on 2024-01-10 (event date given in the report: 2023-12-13). Device: X-ROM POST-OP KNEE BRACE (JOINT, KNEE, EXTERNAL BRACE), manufacturer DJO LLC, FDA product code ITQ. Device problem: Mechanical Problem; Unintended System Motion. Patient problem: No Clinical Signs, Symptoms or Conditions. Reported text: \"IT WAS REPORTED THAT THE HINGE IS STRIPPED SO THE LOCKING MECHANISM ALLEGEDLY DOES NOT LOCK. NO INJURY REPORTED.\"",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfMAUDE/detail.cfm?mdrfoi__id=18486269",
   "relevance": "Competitor: orthosis, brace, bandage or tape",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:26:59+00:00",
   "review_status": "Draft - not reviewed",
@@ -6986,7 +7200,8 @@
   "event_kind": null,
   "id": 260,
   "matched_terms": [
-   "orthosis"
+   "orthosis",
+   "thumb brace"
   ],
   "is_baseline": true,
   "is_new": false,
@@ -7014,6 +7229,7 @@
   "id": 242,
   "matched_terms": [
    "ankle",
+   "x-walker",
    "orthosis"
   ],
   "is_baseline": true,
@@ -7033,7 +7249,7 @@
   "event_date": "2023-10-26",
   "summary": "Field safety notice published by BfArM (Germany): Urgent Field Safety Notice for X-Walker by BORT Medical GmbH. Product group: Orthopaedic / Rehabilitation technology - orthoses. BfArM reference 32175/23. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/15/2023/32175-23_kundeninfo_en.pdf?__blob=publicationFile",
-  "relevance": "Similar product (orthosis, bandage or tape)",
+  "relevance": "Ankle product",
   "competitor": null,
   "language": "en",
   "first_seen_at": "2027-01-01T06:13:33+00:00",
@@ -7041,12 +7257,13 @@
   "event_kind": null,
   "id": 309,
   "matched_terms": [
+   "x-walker",
    "orthoses"
   ],
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "fda_510k",
@@ -7088,7 +7305,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Urgent Field Safety Notice for Reverse Shoulder Prosthesis (RSP) Humeral Socket by Encore Medical, LP (dba DJO Surgical). Product group: Non-active implants - bone surgery. BfArM reference 22772/23. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/11/2023/22772-23_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -7123,6 +7340,9 @@
   "id": 177,
   "matched_terms": [
    "ankle",
+   "kafo",
+   "brace",
+   "limb brace",
    "orthosis"
   ],
   "is_baseline": true,
@@ -7150,7 +7370,10 @@
   "event_kind": null,
   "id": 176,
   "matched_terms": [
+   "afo",
    "ankle",
+   "brace",
+   "limb brace",
    "orthosis"
   ],
   "is_baseline": true,
@@ -7178,7 +7401,10 @@
   "event_kind": null,
   "id": 175,
   "matched_terms": [
+   "afo",
    "ankle",
+   "brace",
+   "limb brace",
    "orthosis"
   ],
   "is_baseline": true,
@@ -7199,7 +7425,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Urgent Field Safety Notice for RSP Glenoid Baseplate HA coating by Encore Medical, LP (dba DJO Surgical). Product group: Non-active implants - bone surgery. BfArM reference 22489/23. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/11/2023/22489-23_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -7579,7 +7805,7 @@
   "summary": "Safety information published by the ANSM (France) for medical devices. Title in French, as published: \"Appareil d'electrostimulation pour reeducation - Gels et lotions pour ultrason des appareils de rééducation gamme Chattanooga - DJO,LLC\". The platform does not translate; the details are in French behind the link.",
   "url": "https://ansm.sante.fr/informations-de-securite/appareil-delectrostimulation-pour-reeducation-gels-et-lotions-pour-ultrason-des-appareils-de-reeducation-gamme-chattanooga-djo-llc",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "fr",
   "first_seen_at": "2027-01-01T06:30:24+00:00",
   "review_status": "Draft - not reviewed",
@@ -7634,7 +7860,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Urgent Field Safety Notice for CHATTANOOGA ultrasound gel and lotions by DJO, LLC. Product group: Ultrasonics - ultrasonic diagnostic equipment. BfArM reference 18932/21. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/19/2021/18932-21_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -7716,7 +7942,7 @@
   "summary": "Field safety corrective action published by Swissmedic (Switzerland), reference Vk_20210830_19. Manufacturer: DJO, LLC. Device: CHATTANOOGA ultrasound gel and lotions. Device type: MD: Coupling gel, non-sterile. First published 2021-09-08; updated by Swissmedic on 2021-09-24 (Added new language). The manufacturer's notice is behind the link.",
   "url": "https://fsca.swissmedic.ch/mep/api/publications/Vk_20210830_19/documents/3",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:38:13+00:00",
   "review_status": "Draft - not reviewed",
@@ -7960,7 +8186,7 @@
   "event_date": "2019-01-25",
   "summary": "Safety information published by the ANSM (France) for medical devices. Title in French, as published: \"Orthèse de membre inférieur - Orthèse cruro-pédieuse (genouillère) KAFO et orthèse pelvi-pédieuse HKAFO - Ottobock\". The platform does not translate; the details are in French behind the link.",
   "url": "https://ansm.sante.fr/informations-de-securite/orthese-de-membre-inferieur-orthese-cruro-pedieuse-genouillere-kafo-et-orthese-pelvi-pedieuse-hkafo-ottobock",
-  "relevance": "Similar product (orthosis, bandage or tape)",
+  "relevance": "Ankle product",
   "competitor": null,
   "language": "fr",
   "first_seen_at": "2027-01-01T06:30:24+00:00",
@@ -7968,12 +8194,14 @@
   "event_kind": null,
   "id": 325,
   "matched_terms": [
+   "hkafo",
+   "kafo",
    "orthèse"
   ],
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "bfarm_fsn",
@@ -7987,7 +8215,7 @@
   "event_date": "2019-01-16",
   "summary": "Field safety notice published by BfArM (Germany): Urgent Field Safety Notice for Artikon.genu-bi-lock Systemkniegelenksatz mit Sperre, Systemschienenbreite 16 und 20 mm by Streifeneder ortho.production GmbH. Product group: Orthopaedic / Rehabilitation technology - orthoses. BfArM reference 00530/19. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/15/2019/00530-19_kundeninfo_en.pdf?__blob=publicationFile",
-  "relevance": "Similar product (orthosis, bandage or tape)",
+  "relevance": "Other product, but its full text names the ankle",
   "competitor": null,
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
@@ -8000,7 +8228,7 @@
   "is_baseline": true,
   "is_new": false,
   "changed_at_source": false,
-  "core": false
+  "core": true
  },
  {
   "source_key": "ansm_safety",
@@ -8153,7 +8381,7 @@
   "summary": "Recall by DJO, LLC, started 2018-06-25 (posted by the FDA 2020-07-13). Product: This is an accessory to Intelect Advanced, Intelect Mobile, Intelect Neo, and V-Sonic devices. NYLATEX WRAP - Product Usage: are intended to be used based on the devices associated with them. Nylatex…. FDA product code IMF. Reason given: The device accessories were not labeled with appropriate latex warning.. Root cause recorded by the FDA: Process change control. Status: Terminated. Recall event 85445.",
   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=180906",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:27:15+00:00",
   "review_status": "Draft - not reviewed",
@@ -8216,7 +8444,9 @@
   "id": 179,
   "matched_terms": [
    "ankle",
-   "brace"
+   "brace",
+   "limb brace",
+   "orthosis"
   ],
   "is_baseline": true,
   "is_new": false,
@@ -8244,6 +8474,9 @@
   "id": 178,
   "matched_terms": [
    "ankle",
+   "brace",
+   "limb brace",
+   "orthosis",
    "support"
   ],
   "is_baseline": true,
@@ -8320,7 +8553,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Urgent Field Safety Notice for 3DKnee by Encore Medical, LP (dba DJO Surgical). Product group: Non-active implants - bone surgery. BfArM reference 05408/17. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/11/2017/05408-17_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -8374,7 +8607,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Recall of RSP monoblock / Turon impaction block fixtures, DJO Surgical / MDSS GmbH. Product group: Medical instruments for use in humans - bone surgery. BfArM reference 01749/17. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/06/2017/01749-17_Kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -8401,7 +8634,7 @@
   "summary": "Medical device recall published by Health Canada: Varios DJO Global Procare Products (2017-01-09). Issue: Medical devices. Recall class: Type III. Category: Medical devices. The date is the date Health Canada last updated the entry.",
   "url": "https://recalls-rappels.canada.ca/en/alert-recall/varios-djo-global-procare-products-2017-01-09",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T17:39:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -8582,6 +8815,33 @@
   "core": true
  },
  {
+  "source_key": "hc_recalls",
+  "source_name": "Health Canada recalls and safety alerts (medical devices)",
+  "country": "Canada",
+  "finding_type": "Recall",
+  "external_id": "55058",
+  "title": "Recall: Ossur HF Leg, Arm and Neck Braces - contain rubber latex material (2016-04-06)",
+  "product": "Ossur HF Leg, Arm and Neck Braces - contain rubber latex material (2016-04-06)",
+  "manufacturer": "",
+  "event_date": "2016-04-15",
+  "summary": "Medical device recall published by Health Canada: Ossur HF Leg, Arm and Neck Braces - contain rubber latex material (2016-04-06). Issue: Medical devices. Recall class: Type III. Category: Medical devices. The date is the date Health Canada last updated the entry.",
+  "url": "https://recalls-rappels.canada.ca/en/alert-recall/ossur-hf-leg-arm-and-neck-braces-contain-rubber-latex-material-2016-04-06",
+  "relevance": "Similar product (orthosis, bandage or tape)",
+  "competitor": null,
+  "language": "en",
+  "first_seen_at": "2027-01-02T06:29:59+00:00",
+  "review_status": "Draft - not reviewed",
+  "event_kind": null,
+  "id": 337,
+  "matched_terms": [
+   "neck braces"
+  ],
+  "is_baseline": true,
+  "is_new": false,
+  "changed_at_source": false,
+  "core": false
+ },
+ {
   "source_key": "bfarm_fsn",
   "source_name": "BfArM field safety notices (Kundeninformationen)",
   "country": "Germany",
@@ -8730,7 +8990,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Safety Notice for the RSP Monoblock Fixture, Encore Medical dba DJO Surgical LLC. Product group: Medical instruments for use in humans - bone surgery. BfArM reference 06880/15. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/06/2015/06880-15_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -8867,7 +9127,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Safety Notice for the VenaFlow 30 B-B and 30 BI-B , DJO Global. Product group: Physical therapy - massage / mobility devices. BfArM reference 03260/13. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/16/2013/03260-13_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -8978,7 +9238,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Lot Recall of the tibial broach Foundation, DJO Surgical. Product group: Medical instruments for use in humans. BfArM reference 04987/11. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/06/2011/04987-11_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -9005,7 +9265,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Lot Recall of Tibial Broaches, DJO Surgical. Product group: Medical instruments for use in humans. BfArM reference 01821/11. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/06/2011/01821-11_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -9032,7 +9292,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Lot Recall for the RSP Humeral Socket Shells, DJO Surgical. Product group: Non-active implants. BfArM reference 01823/11. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/11/2011/01823-11_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
@@ -9086,7 +9346,7 @@
   "summary": "Field safety notice published by BfArM (Germany): Recall of one lot of femoral Modular Neck System, DJO Surgical (formerly Encore Medical). Product group: Non-active implants. BfArM reference 00984/09. The details are in the manufacturer's notice behind the link.",
   "url": "https://www.bfarm.de/SharedDocs/Kundeninfos/EN/11/2009/00984-09_kundeninfo_en.pdf?__blob=publicationFile",
   "relevance": "Competitor (other product)",
-  "competitor": "Aircast",
+  "competitor": "DJO (company of Aircast and DonJoy)",
   "language": "en",
   "first_seen_at": "2026-12-14T16:36:53+00:00",
   "review_status": "Draft - not reviewed",
